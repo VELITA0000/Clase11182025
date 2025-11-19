@@ -1,0 +1,8 @@
+name: Action 1 Vela
+on: [push]
+jobs: 
+  build:
+    runs-on: ubuntu-latest
+    stepts:
+    - name: Print something
+      run: echo "Hello World"
