@@ -3,6 +3,6 @@ on: [push]
 jobs: 
   build:
     runs-on: ubuntu-latest
-    stepts:
+    steps:
     - name: Print something
       run: echo "Hello World"
